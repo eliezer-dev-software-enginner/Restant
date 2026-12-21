@@ -22,8 +22,8 @@ import megalodonte.props.InputProps;
 import megalodonte.props.RowProps;
 import megalodonte.props.SelectProps;
 import megalodonte.props.TextProps;
-import megalodonte.base.route.v2.ScreenContextInterface;
-import megalodonte.v2.Show;
+import megalodonte.base.route.ScreenContextInterface;
+import megalodonte.Show;
 
 import java.util.List;
 import java.util.Map;
