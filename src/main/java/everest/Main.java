@@ -15,7 +15,7 @@ import megalodonte.base.UI;
 import megalodonte.base.async.Async;
 import megalodonte.base.theme.ThemeManager;
 import megalodonte.base.route.RouteTable;
-import megalodonte.router.v5.Router;
+import megalodonte.router.Router;
 import everest.core.AppRoutes;
 import everest.core.Themes;
 import everest.sync.SQLiteManager;

@@ -5,10 +5,10 @@ module everest {
     requires transitive megalodonte.base.desktop;
     requires transitive megalodonte.components.desktop;
     requires transitive megalodonte.reactivity.desktop;
-    // Migrated from the non-existent megalodonte.router.v4 API to the current
-    // megalodonte.router.v5. `Router` now takes a megalodonte.base.route.RouteTable,
+    // Migrated from the non-existent megalodonte.router API to the current
+    // megalodonte.router. `Router` now takes a megalodonte.base.route.RouteTable,
     // routes are plain megalodonte.base.route.Route records, and screens receive a
-    // megalodonte.base.route.v2.ScreenContextInterface (was v4.ScreenContext).
+    // megalodonte.base.route.ScreenContextInterface (was v4.ScreenContext).
     requires megalodonte.router.desktop;
 
     requires transitive javafx.base;
